@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paani Alert - Report</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>💧 Paani Alert</h1><div>Report water problems and track the fix</div></header>
+<nav>
+  <a href="index.html" class="active">Report</a>
+  <a href="map.html">Map</a>
+  <a href="tanker.html">Tanker</a>
+  <a href="admin.html">Admin</a>
+</nav>
+<main>
+    <form class="card" id="reportForm">
+      <label for="type">Problem</label>
+      <select id="type"><option>Leak</option><option>Flooded street</option></select>
+      <label for="photo">Photo</label>
+      <input type="file" id="photo" accept="image/*" required>
+      <img id="preview" class="photo" alt="Selected photo" hidden>
+      <label for="note">Details (optional)</label>
+      <textarea id="note" rows="2" maxlength="200" placeholder="e.g. Pipe burst near the school gate"></textarea>
+      <label>Location</label>
+      <button type="button" class="btn alt" id="gps">📍 Use my location</button>
+      <div class="muted" id="locText">Or tap on the map below.</div>
+      <div id="pickMap"></div>
+      <button class="btn" id="submitBtn">Submit report</button>
+      <div class="muted" id="reportMsg" role="status"></div>
+    </form>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

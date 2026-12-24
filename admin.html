@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paani Alert - Admin</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>💧 Paani Alert</h1><div>Report water problems and track the fix</div></header>
+<nav>
+  <a href="index.html">Report</a>
+  <a href="map.html">Map</a>
+  <a href="tanker.html">Tanker</a>
+  <a href="admin.html" class="active">Admin</a>
+</nav>
+<main>
+    <div class="card">
+      <label for="key">Gemini API key (kept only in this browser)</label>
+      <input type="password" id="key" autocomplete="off">
+      <label for="model">Model</label>
+      <input id="model">
+      <button class="btn" id="saveKey">Save</button>
+      <button class="btn alt" id="seed">Load demo data</button>
+      <button class="btn alt" id="clear">Clear all data</button>
+    </div>
+    <h3>Reports</h3><div id="adminReports"></div>
+    <h3>Tanker queue</h3><div id="adminTankers"></div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

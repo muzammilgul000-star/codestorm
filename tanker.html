@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paani Alert - Tanker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>💧 Paani Alert</h1><div>Report water problems and track the fix</div></header>
+<nav>
+  <a href="index.html">Report</a>
+  <a href="map.html">Map</a>
+  <a href="tanker.html" class="active">Tanker</a>
+  <a href="admin.html">Admin</a>
+</nav>
+<main>
+    <form class="card" id="tankerForm">
+      <label for="tName">Name</label><input id="tName" required maxlength="50">
+      <label for="tArea">Address / area</label><input id="tArea" required maxlength="100">
+      <label for="tSize">Tanker size</label>
+      <select id="tSize"><option>1000 gallons</option><option>2000 gallons</option><option>5000 gallons</option></select>
+      <button class="btn">Request tanker</button>
+    </form>
+    <div id="myTankers"></div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
